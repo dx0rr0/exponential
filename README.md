@@ -19,11 +19,29 @@ I got into AI out of pure curiosity: I wanted to understand how a computer could
 
 ### Most-Prideful Builds
 
-| Project | Role & stack | Impact / Demo |
-|---|---|---|
-| **[Video RAG](https://github.com/dx0rr0/RAG-App)** | Solo • Python, FastAPI, SQLite, OpenRouter, MCP | **[Try it live](https://video-rag-demo.onrender.com)** and ask the AI Engineer talks anything. It turns any YouTube channel, podcast or recording into a library you can question: hybrid BM25 + BGE-M3 retrieval with RRF, answers that cite the exact minute, citation checks, a faithfulness check, and an honest "the talks don't cover that" when the evidence isn't there. |
-| **[Voice claims agent](https://github.com/dx0rr0/fnol-voice-agent)** | Solo • Django Channels, Celery, Postgres, React + TypeScript | **[Watch the demo](https://www.youtube.com/watch?v=l7fzFCCbyWM)**: a Spanish voice agent that takes a car-insurance claim over the phone. The LLM does the talking, but the code owns the flow and validates every field the model proposes, critical messages come from templates instead of the LLM, and seven eval scenarios run against an LLM playing the caller. |
-| **[IronLog](https://github.com/dx0rr0/IronLog)** | Solo • React, Vite, IndexedDB, PWA | **[Open it](https://ironlog-henna-ten.vercel.app/)** (works best on your phone). The offline-first workout tracker I use every time I train. I export my history as JSON and analyse my training with an LLM. |
+#### 🎬 [Video RAG](https://github.com/dx0rr0/RAG-App) · [Try it live](https://video-rag-demo.onrender.com)
+
+*Solo • Python, FastAPI, SQLite, OpenRouter, MCP*
+
+[![Video RAG answering a question about a talk, with citations to the exact minute](https://raw.githubusercontent.com/dx0rr0/exponential/main/assets/video-rag.gif)](https://video-rag-demo.onrender.com)
+
+Ask the AI Engineer talks anything. It turns any YouTube channel, podcast or recording into a library you can question: hybrid BM25 + BGE-M3 retrieval with RRF, answers that cite the exact minute, citation checks, a faithfulness check, and an honest "the talks don't cover that" when the evidence isn't there.
+
+#### 📞 [Voice claims agent](https://github.com/dx0rr0/fnol-voice-agent) · [Watch the demo](https://www.youtube.com/watch?v=l7fzFCCbyWM)
+
+*Solo • Django Channels, Celery, Postgres, React + TypeScript*
+
+[![Demo video of the voice claims agent](https://raw.githubusercontent.com/dx0rr0/exponential/main/assets/voice-agent.jpg)](https://www.youtube.com/watch?v=l7fzFCCbyWM)
+
+A Spanish voice agent that takes a car-insurance claim over the phone. The LLM does the talking, but the code owns the flow and validates every field the model proposes, critical messages come from templates instead of the LLM, and seven eval scenarios run against an LLM playing the caller.
+
+#### 🏋️ [IronLog](https://github.com/dx0rr0/IronLog) · [Open it](https://ironlog-henna-ten.vercel.app/)
+
+*Solo • React, Vite, IndexedDB, PWA*
+
+[![IronLog on a phone: home, a workout in progress and the progress charts](https://raw.githubusercontent.com/dx0rr0/exponential/main/assets/ironlog.png)](https://ironlog-henna-ten.vercel.app/)
+
+The offline-first workout tracker I use every time I train (works best on your phone; the screenshots use sample data). I export my history as JSON and analyse my training with an LLM.
 
 *More builds:* [kindle-drop](https://github.com/dx0rr0/kindle-drop) (send articles and PDFs to a Kindle over SFTP, with PDF→EPUB conversion), [TranslatEpub](https://github.com/dx0rr0/TranslatEpub) (translate books with LLMs: batching, caching, retries and cost tracking), a [Transformer from scratch](https://github.com/dx0rr0/Transformer-Implementation) in PyTorch, and [lora-int8-lab](https://github.com/dx0rr0/lora-int8-lab) (hand-written LoRA and int8 quantization, in progress).
 
