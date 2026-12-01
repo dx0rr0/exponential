@@ -27,7 +27,7 @@ I got into AI out of pure curiosity: I wanted to understand how a computer could
 
 Ask the AI Engineer talks anything. It turns any YouTube channel, podcast or recording into a library you can question: hybrid BM25 + BGE-M3 retrieval with RRF, answers that cite the exact minute, citation checks, a faithfulness check, and an honest "the talks don't cover that" when the evidence isn't there.
 
-#### 📞 [Voice claims agent](https://github.com/dx0rr0/fnol-voice-agent) · [Watch the demo](https://www.youtube.com/watch?v=l7fzFCCbyWM)
+#### 📞 [Voice claims agent](https://github.com/dx0rr0/voice-claims-agent) · [Watch the demo](https://www.youtube.com/watch?v=l7fzFCCbyWM)
 
 *Solo • Django Channels, Celery, Postgres, React + TypeScript*
 
