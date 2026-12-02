@@ -13,7 +13,7 @@ I got into AI out of pure curiosity: I wanted to understand how a computer could
 
 - **Nova: agent accuracy from 89% to 97%.** A new ranking for location resolution pushed the recruiter agent from 89% to 97% on a labelled benchmark of 264 queries, and it shipped to production.
 - **Nova: 24 new countries in the data pipeline.** I ingested and cleaned their profiles so the search could use them, in a database of 800M+ profiles. Along the way I added new tools to the agent and, because nobody had asked for it yet, a cache for LLM calls.
-- **Pangeanic: voice and language services for a European Commission project.** Speech-to-text, text-to-speech, dubbing, subtitles and translation as microservices, deployed by me with Docker, AWS ECS and CI/CD. I met the client every week, and when they asked for building blocks instead of end-to-end flows, I split the API into atomic endpoints they could combine.
+- **Pangeanic: voice and language services for a European Commission project.** Speech-to-text, text-to-speech, dubbing, subtitles and translation as microservices, containerised with Docker and deployed to production by me on AWS (ECR, Docker Compose). I met the client every week, and when they asked for building blocks instead of end-to-end flows, I split the API into atomic endpoints they could combine.
 - **Pangeanic: human-in-the-loop review.** I designed and built the workflow that handed linguists an automatic transcript to fix instead of making them transcribe from scratch, which cut their review time in half.
 - **Research: two papers at ICIAP**, including COVID prediction from chest X-rays. My final-degree project, detecting gravitational waves with neural networks, got honours.
 
@@ -48,7 +48,7 @@ The offline-first workout tracker I use every time I train (works best on your p
 ### Experience (TL;DR)
 
 - **AI Engineer, Nova**: *Jun 2026 – Sep 2026.* AI agent for recruiters: agent tools, location resolution, data pipeline. Python, LangGraph, MongoDB Atlas Search, Prefect, Langfuse.
-- **AI Engineer, Pangeanic**: *Sep 2024 – Jun 2026.* Voice and language microservices for a European Commission project, plus human-in-the-loop review. Python, FastAPI, AWS (ECS, S3, SQS), Docker, CI/CD.
+- **AI Engineer, Pangeanic**: *Sep 2024 – Jun 2026.* Voice and language microservices for a European Commission project, plus human-in-the-loop review. Python, FastAPI, AWS (ECR, S3, SQS), Docker, Docker Compose.
 - **ML Researcher, Universitat Politècnica de València (PRHLT)**: *2021 – 2024.* Computer vision and deep learning; two ICIAP papers.
 - **Education**: BSc Computer Engineering, UPV (8.7/10, 7 distinctions). MSc in Artificial Intelligence, UPV: coursework completed (8.1/10), thesis not submitted.
 
